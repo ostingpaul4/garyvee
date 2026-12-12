@@ -1,0 +1,4 @@
+interface:
+  display_name: "GaryVee Idea Review"
+  short_description: "Challenge a Peacemaker idea and design a small test"
+  default_prompt: "Use $garyvee to challenge my idea, show me a stronger version and tell me what to test first."
